@@ -1,10 +1,14 @@
 # Northbound. / 北行
 
-成品：`E:\Aclaw文件\交互作品_离线HTML\北行_Northbound_峡湾航记.html`。双击打开即可运行，不依赖网络或本目录中的任何文件。
+[在线体验](https://129kkkl.github.io/offline-interactive-works/北行_Northbound_峡湾航记.html) · [获取离线文件](https://github.com/129kkkl/offline-interactive-works/blob/main/北行_Northbound_峡湾航记.html)
+
+在 GitHub 文件页选择 **Download raw file**，双击下载的 HTML 即可离线运行，无需安装 Node.js。
 
 ## 构建
 
-`node build.mjs`。脚本将工作区已有的 Three.js r160 UMD 版本与 `scene.js`、`index.template.html` 打包，执行 JavaScript 解析与外部资源检查，再写出单个 HTML 文件。需要在本机工作区构建；成品运行不需要 Node.js。
+1. 准备 Three.js r160 的 UMD 文件 `three.min.js`。
+2. 在 [build.mjs](./build.mjs) 中，将 `destination` 改为本机的 HTML 输出路径，并把读取 `three.min.js` 的路径改为上一步的文件位置。
+3. 在项目根目录运行 `node build.mjs`。脚本会将 Three.js、`scene.js` 和 `index.template.html` 打包，完成脚本语法与外部资源检查后生成单个 HTML 文件。
 
 ## 验收
 
